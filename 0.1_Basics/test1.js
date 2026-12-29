@@ -3,5 +3,12 @@ const player = {
     Gems : 500,
 };
 
+//console.log(player.Gems);
 
-console.log(player.Gems);
+
+let counter = 0
+let r = ++counter;
+
+
+console.log(counter);
+
