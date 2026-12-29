@@ -1,2 +1,2 @@
 # JavaScript-learningGuide
-leanring java using youtube.
+learning javaScript using youtube.
