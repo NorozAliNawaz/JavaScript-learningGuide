@@ -19,3 +19,17 @@ console.table([Name, anothername])
 │    1    │ 'Changed' │
 └─────────┴───────────┘
 */
+
+Userone = {
+    user: "Zen",
+    password : 1001
+};
+
+console.log(Userone.password);
+
+let usertwo = Userone;
+
+usertwo.password = Number("0000")
+
+console.log(Userone.password);
+console.log(usertwo.password)
