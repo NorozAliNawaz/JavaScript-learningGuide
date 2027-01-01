@@ -7,3 +7,8 @@ const gameName = new String("nez");
 
 console.log(gameName.__proto__);
 
+const dog = {
+    bark() {
+        console.log("Barking...");
+    }
+};
