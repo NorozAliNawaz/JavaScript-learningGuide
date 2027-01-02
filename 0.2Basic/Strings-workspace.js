@@ -1,14 +1,15 @@
-const name = "zen"
-let age = 16
+const First_obj  = {
+    names: ["Zen", "Bachafish"],
+    age: 17,
 
-console.log(`hello my name is ${name} and i am  ${age} years old`);
+    bio: function() {
+        console.log(`my name is ${this.names[1]} and i am ${this.age} old! `);
+    },
 
-const gameName = new String("nez");
-
-console.log(gameName.__proto__);
-
-const dog = {
-    bark() {
-        console.log("Barking...");
+    introduction: function() {
+        console.log(`hello! i am ${this.names[0]}`);
+        
     }
 };
+
+First_obj.introduction()
